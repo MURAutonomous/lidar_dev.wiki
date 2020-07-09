@@ -18,6 +18,13 @@ For the particular one used for this setup, it was configured to have automatic 
     * Set Netmask to `255.255.255.0`
     * Set Gateway to `192.168.1.10`
 
+However if the LiDAR is still not seen, try using `Link-local` mode also under the `Wired` connection.
+
+If the option for `Link-local` is not there, use the following `IPv4` configuration,
+    * Set Address to `169.254.0.70`
+    * Set Netmask to `255.255.0.0`
+    * Set Gateway to `169.254.0.1`
+
 Now, we should be able to `ping` either of the following and receive responses. If something is not working, try rebooting the host computer.
 
 ```
