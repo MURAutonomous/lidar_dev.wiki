@@ -6,7 +6,7 @@ The chosen method is to apply `CropBox` filter which define the approximate box 
 
 ## Parameters Setup
 
-![lidar_crop](https://imgur.com/0IR1Cyj)
+![lidar_crop](https://i.imgur.com/0IR1Cyj.png)
 
 The crop box volume is defined in terms of the `os1_sensor` frame. The diagram illustrates how the box volume is defined for `x` and `y` parameters. The `z` parameters correspond to the height of the agent.
 
